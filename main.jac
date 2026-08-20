@@ -1,11 +1,14 @@
-import from logs.store {
-    list_projects, list_sessions, get_session,
-    ProjectSummary, SessionSummary, ParsedSession,
-    TrajectoryNode, SubagentRef, SessionStats,
-}
+"""ClaudeLogViewer - Entry Point.
 
-import ".styles.global.css";
+Combines server-side endpoints with the client-side UI.
+"""
 
-def:pub app(children: any) -> JsxElement {
-    return <>{children}</>;
+# Server-side imports
+import from endpoints { TrajectoryMessage, TrajectoryEdge, ListTrajectories, ListProjects, PostTrajectoryMessage }
+
+# Client-side UI
+import from .TrajectoryViewer { TrajectoryViewerShell }
+
+def:pub app -> JsxElement {
+    <TrajectoryViewerShell/>
 }

@@ -1,0 +1,5 @@
+{"uuid": "1", "type": "user", "message": {"content": [{"type": "text", "text": "Hello, how are you?"}]}, "timestamp": "2026-08-19T10:00:00Z", "parentUuid": null}
+{"uuid": "2", "type": "assistant", "message": {"content": [{"type": "text", "text": "I'm doing well! How can I help you?"}]}, "timestamp": "2026-08-19T10:00:05Z", "parentUuid": "1"}
+{"uuid": "3", "type": "user", "message": {"content": [{"type": "text", "text": "Can you read this file?"}, {"type": "tool_use", "name": "Read", "input": {"file_path": "test.txt"}}]}, "timestamp": "2026-08-19T10:00:10Z", "parentUuid": "2"}
+{"uuid": "4", "type": "assistant", "message": {"content": [{"type": "thinking", "thinking": "I need to read the file first"}, {"type": "tool_use", "name": "Read", "input": {"file_path": "test.txt"}}]}, "timestamp": "2026-08-19T10:00:15Z", "parentUuid": "3"}
+{"uuid": "5", "type": "user", "message": {"content": [{"type": "tool_result", "content": "File content: Hello World"}]}, "timestamp": "2026-08-19T10:00:20Z", "parentUuid": "4"}
